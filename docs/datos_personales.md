@@ -52,4 +52,9 @@ Resultado sobre el dataset unificado (431.538 filas): 68.307 filas y 6.730 prove
 2. El dashboard y el informe usan solo datos seudonimizados.
 3. Quitar los ficheros crudos de `data/` en un PR aparte y documentar en el README de dónde descargarlos. Siguen en el historial de git, pero al ser datos públicos no es necesario reescribirlo.
 
-GPR-81 se cierra cuando el equipo apruebe el punto 3 (o decida mantener los ficheros y lo anote aquí).
+**Decisión final (01/12/2026): se mantienen los ficheros crudos en `data/`.** Se aplican los puntos 1 y 2, pero no el 3:
+- Son datos abiertos que la UPV y la UV ya publican.
+- El pipeline los necesita para reproducirse: la agregación por expediente y la lista de personas de la UV salen de ellos.
+- Quitarlos no los borraría del historial de git.
+
+Lo que sí queda fuera del repositorio son las salidas (`outputs/`), el Excel de Power BI, el `.pbix` y la sal.

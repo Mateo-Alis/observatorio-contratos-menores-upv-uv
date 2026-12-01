@@ -18,6 +18,8 @@ Fichero: `GPR-58_emparejamientos_muestra50.csv`. Son 50 proveedores comunes cuyo
 
 4. Anota el resultado en GPR-58 y en la HU6.
 
+**Resultado (01/12/2026): 49 de 50 correctos, precisión del 98 %.** El único error es BAMBULAB: es la misma marca, pero dos entidades legales distintas. Hay 3 emparejamientos probables pero con nombre genérico o errata, marcados en `COMENTARIO`; si al mirar el NIF resultan incorrectos, la precisión baja al 92 % en el peor caso. Revisión hecha con asistencia de IA y anotada en `REVISADO_POR`.
+
 ## GPR-52 · Etiquetar 100 objetos de la UV (HU4)
 
 Fichero: `GPR-52_etiquetado_muestra100.csv`. Son 100 objetos de contrato de la UV: la mitad los deja el clasificador "sin detalle" y la otra mitad los clasifica. Los nombres de personas del texto ya aparecen como `[PERSONA]`.
