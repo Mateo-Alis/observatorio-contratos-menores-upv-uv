@@ -4,8 +4,9 @@ Regla (la misma del PMV presentado en la review del Sprint 1; reproduce sus 2.71
 
 - Solo proveedores de tipo "Empresa / persona física / otro".
 - Se agrupan los pagos por universidad, año, unidad compradora, proveedor
-  (``PROVEEDOR_CLAVE``) y tipo de contrato. En la UPV la unidad es el centro directivo;
-  la UV no publica la unidad, así que allí se agrupa la universidad completa.
+  (``PROVEEDOR_CLAVE``) y tipo de contrato. En la UPV la unidad es el centro directivo.
+  La UV publica la «Unidad funcional», pero el dataset unificado no la conserva, así que
+  allí se agrupa la universidad completa (mejora pendiente).
 - Hay alerta si el grupo tiene al menos 2 pagos, **todos** por debajo del umbral del
   contrato menor (40.000 € en obras, 15.000 € en el resto) y **juntos lo superan**.
 
