@@ -106,6 +106,7 @@ docs/               Documentos del proyecto, pipeline, datos personales y valida
   powerbi/          Guía de montaje del dashboard y tema de colores (HU10)
   manual_dashboard.md  Manual de uso del dashboard (GPR-115)
   pruebas/          Protocolos de prueba con personas ajenas (GPR-111, GPR-116)
+  definicion_de_hecho.md  Definition of Done del equipo (GPR-16, GPR-140)
 notebooks/          Exploración y EDA
 src/observatorio/   Código del pipeline
   carga.py                    Lectura de ficheros
